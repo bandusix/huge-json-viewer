@@ -1,7 +1,7 @@
 {
   "name": "huge-json-viewer",
   "private": true,
-  "version": "0.5.1",
+  "version": "0.5.2",
   "type": "module",
   "description": "A fast native viewer for multi-gigabyte JSON files on macOS and Windows",
   "license": "MIT",

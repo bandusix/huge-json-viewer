@@ -4,6 +4,13 @@ All notable changes to **BigJSON** (formerly Huge JSON Viewer) are documented
 here. The format follows [Keep a Changelog](https://keepachangelog.com/), and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.5.2] — 2026-07-27
+
+### Changed
+- Added the attribution and dedication line — *Copyright © 2018-2026, bandusix,
+  All Rights Reserved · Built by bandusix · Write for Gilia and those who suffer
+  from the big JSON file* — to the start screen and the website footer.
+
 ## [0.5.1] — 2026-07-12
 
 ### Added
