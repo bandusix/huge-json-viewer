@@ -77,6 +77,11 @@ const en: Dict = {
   "loading.union": "Merging files…",
   "union.skipped": "{n} file(s) could not be parsed and were skipped",
   "empty.free": "Free · open source · commercial use OK (MIT) — nothing to license",
+  // Attribution + dedication — intentionally the same in every locale (names and
+  // the legal notice are not translated), so it lives only in `en` and reaches
+  // other locales through the English fallback in t().
+  "empty.copyright":
+    "Copyright © 2018-2026, bandusix, All Rights Reserved · Built by bandusix · Write for Gilia and those who suffer from the big JSON file",
   "empty.paste": "Paste JSON",
   "ctx.copyKey": "Copy key",
   "ctx.copyValue": "Copy value",

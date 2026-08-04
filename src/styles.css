@@ -970,6 +970,17 @@ kbd {
   color: var(--text-faint);
 }
 
+/* Small attribution/dedication line at the bottom of the empty state. */
+.empty-copyright {
+  margin-top: 18px;
+  max-width: 560px;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: var(--text-faint);
+  opacity: 0.75;
+  text-align: center;
+}
+
 [hidden] {
   display: none !important;
 }
